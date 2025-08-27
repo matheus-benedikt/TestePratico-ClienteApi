@@ -1,0 +1,37 @@
+# Arquivos e pastas do Visual Studio
+.vs/
+*.suo
+*.user
+
+# Pastas de compilação
+[Bb]in/
+[Oo]bj/
+
+# Arquivos de banco de dados locais
+*.mdf
+*.ldf
+
+# Arquivos gerados
+*.VC.db
+*.opensdf
+*.sdf
+*.cache
+*.[Cc]ache
+*.psess
+*.vsp
+*.vspx
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.log
+*.scc
